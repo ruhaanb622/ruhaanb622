@@ -5,6 +5,8 @@
 
 ---
 
+![Profile views](https://komarev.com/ghpvc/?username=ruhaanb622&label=Profile%20views&color=0e75b6&style=flat)
+
 ## About Me
 
 - Interested in mechanical and electrical engineering, robotics, and aerospace.
@@ -43,6 +45,10 @@
 - Computer vision and machine learning
 - Mechanical design and CAD
 - Full-stack software development
+
+## GitHub Stats
+
+![Ruhaan's GitHub stats](https://github-readme-stats.vercel.app/api?username=ruhaanb622&show_icons=true&theme=default&hide_border=false)
 
 ---
 
